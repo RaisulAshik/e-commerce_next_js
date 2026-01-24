@@ -1,4 +1,4 @@
-"use client";
+//"use client";
 
 import ResetPasswordForm from "@/components/auth/ResetPasswordForm";
 import { Metadata } from "next";
